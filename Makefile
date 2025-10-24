@@ -1,15 +1,15 @@
 CC = g++
 
 CFlags = -Wall -g
-
+DIRECTORY = ./src
 all: mgrep
 
-mgrep: main.o
-	$(CC) $(CFLAGS) main.o funcitons.o -o mgrep
+mgrep: ./src/main.o
+	$(CC) $(CFLAGS) ./src/main.o -o mgrep
 
-main.o: main.cpp
-	$(CC) $(CFLAGS) -c main.cpp -o main.o
+main.o: ./src/main.cpp
+	$(CC) $(CFLAGS) -c ./src/main.cpp -o ./src/main.o
 
 clean:
-	rm -f *.o mgrep
+	rm -f ./src/*.o mgrep
 
